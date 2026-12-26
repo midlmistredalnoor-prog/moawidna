@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مواعيدنا الوردية 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- زخارف الخلفية -->
+    <div class="floating-decorations">
+        <span class="float-item">🌸</span>
+        <span class="float-item">💖</span>
+        <span class="float-item">✨</span>
+        <span class="float-item">🌷</span>
+        <span class="float-item">💗</span>
+        <span class="float-item">⭐</span>
+        <span class="float-item">🌸</span>
+        <span class="float-item">💕</span>
+    </div>
+
+    <div class="container">
+        <!-- الترويسة -->
+        <header class="header">
+            <h1 class="main-title">🎀 مواعيدنا الوردية 🎀</h1>
+            <p class="welcome-msg">أهلًا ببنات البيت الجميلات 💗</p>
+            <p class="motivational" id="motivational">المواعين تخلص بسرعة لما نتعاون 🌷</p>
+        </header>
+
+        <!-- قسم إضافة الأسماء -->
+        <section class="card names-section">
+            <h2 class="section-title">✨ أفراد الأسرة ✨</h2>
+            <div class="input-group">
+                <input type="text" id="nameInput" placeholder="اكتبي اسم الأخت هنا..." maxlength="20">
+                <button id="addBtn" class="btn btn-pink">➕ أضيفي الاسم</button>
+            </div>
+            <div id="namesList" class="names-list"></div>
+        </section>
+
+        <!-- قسم الجدول -->
+        <section class="card schedule-section">
+            <h2 class="section-title">📅 جدول الأسبوع 📅</h2>
+            <button id="generateBtn" class="btn btn-purple">🌸 وزعي لنا الأيام 🌸</button>
+            
+            <div id="scheduleContainer" class="schedule-container hidden">
+                <div id="weekSchedule" class="week-schedule"></div>
+            </div>
+        </section>
+
+        <!-- قسم الإحصائيات -->
+        <section class="card stats-section hidden" id="statsSection">
+            <h2 class="section-title">📊 متابعة الإنجاز 📊</h2>
+            
+            <div class="current-turn">
+                <span class="label">صاحبة الدور الحالي:</span>
+                <span class="current-name" id="currentName">—</span>
+            </div>
+
+            <div class="progress-wrapper">
+                <div class="progress-label">
+                    <span>نسبة الإنجاز</span>
+                    <span id="progressPercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box completed">
+                    <div class="stat-number" id="completedCount">0</div>
+                    <div class="stat-label">✅ مكتملة</div>
+                </div>
+                <div class="stat-box remaining">
+                    <div class="stat-number" id="remainingCount">0</div>
+                    <div class="stat-label">⏳ متبقية</div>
+                </div>
+            </div>
+
+            <button id="resetBtn" class="btn btn-soft">🔄 إعادة ضبط الأسبوع</button>
+        </section>
+
+        <!-- التذييل -->
+        <footer class="footer">
+            <p>صُنع بكل حب 💕 لأجمل أخوات في الدنيا</p>
+        </footer>
+    </div>
+
+    <!-- حاوية الاحتفال -->
+    <div id="celebrationContainer" class="celebration-container"></div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
